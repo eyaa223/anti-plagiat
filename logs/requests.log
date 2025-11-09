@@ -1,0 +1,103 @@
+2025-11-09 22:36:11 | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.29:5000
+2025-11-09 22:36:11 | [33mPress CTRL+C to quit[0m
+2025-11-09 22:36:11 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:36:11 |  * Debugger is active!
+2025-11-09 22:36:11 |  * Debugger PIN: 501-271-173
+2025-11-09 22:36:49 | Requête reçue de 127.0.0.1 | Texte: "etait etoile..."
+2025-11-09 22:36:49 | 127.0.0.1 - - [09/Nov/2025 22:36:49] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 22:37:23 | Requête reçue de 127.0.0.1 | Texte: "eya etait agreable mon pere je taime..."
+2025-11-09 22:37:23 | 127.0.0.1 - - [09/Nov/2025 22:37:23] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 22:37:38 | 127.0.0.1 - - [09/Nov/2025 22:37:38] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-09 22:37:48 | 127.0.0.1 - - [09/Nov/2025 22:37:48] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-09 22:37:48 | 127.0.0.1 - - [09/Nov/2025 22:37:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-09 22:37:50 | 127.0.0.1 - - [09/Nov/2025 22:37:50] "GET /status HTTP/1.1" 200 -
+2025-11-09 22:39:09 | 127.0.0.1 - - [09/Nov/2025 22:39:09] "[33mGET / HTTP/1.1[0m" 404 -
+2025-11-09 22:39:14 | 127.0.0.1 - - [09/Nov/2025 22:39:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-09 22:39:40 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 22:39:40 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 22:39:40 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 22:39:41 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:39:42 |  * Debugger is active!
+2025-11-09 22:39:42 |  * Debugger PIN: 501-271-173
+2025-11-09 22:40:09 | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.1.29:5000
+2025-11-09 22:40:09 | [33mPress CTRL+C to quit[0m
+2025-11-09 22:40:09 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:40:10 |  * Debugger is active!
+2025-11-09 22:40:10 |  * Debugger PIN: 501-271-173
+2025-11-09 22:40:14 | 127.0.0.1 - - [09/Nov/2025 22:40:14] "GET / HTTP/1.1" 200 -
+2025-11-09 22:40:37 | 127.0.0.1 - - [09/Nov/2025 22:40:37] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 22:41:56 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\config.py', reloading
+2025-11-09 22:41:56 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\config.py', reloading
+2025-11-09 22:41:56 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\config.py', reloading
+2025-11-09 22:41:56 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:41:57 |  * Debugger is active!
+2025-11-09 22:41:57 |  * Debugger PIN: 501-271-173
+2025-11-09 22:42:13 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 22:42:13 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 22:42:14 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:42:15 |  * Debugger is active!
+2025-11-09 22:42:15 |  * Debugger PIN: 501-271-173
+2025-11-09 22:42:32 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\client.py', reloading
+2025-11-09 22:42:32 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\client.py', reloading
+2025-11-09 22:42:32 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\client.py', reloading
+2025-11-09 22:42:33 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:42:34 |  * Debugger is active!
+2025-11-09 22:42:34 |  * Debugger PIN: 501-271-173
+2025-11-09 22:43:26 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\client.py', reloading
+2025-11-09 22:43:26 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:43:27 |  * Debugger is active!
+2025-11-09 22:43:27 |  * Debugger PIN: 501-271-173
+2025-11-09 22:43:45 | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-09 22:43:45 | [33mPress CTRL+C to quit[0m
+2025-11-09 22:43:45 |  * Restarting with watchdog (windowsapi)
+2025-11-09 22:43:46 |  * Debugger is active!
+2025-11-09 22:43:46 |  * Debugger PIN: 501-271-173
+2025-11-09 22:44:10 | 127.0.0.1 | "eya etait voila agreable..."
+2025-11-09 22:44:11 | 127.0.0.1 - - [09/Nov/2025 22:44:11] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 22:44:27 | 127.0.0.1 - - [09/Nov/2025 22:44:27] "GET / HTTP/1.1" 200 -
+2025-11-09 23:21:27 | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-09 23:21:27 | [33mPress CTRL+C to quit[0m
+2025-11-09 23:21:27 |  * Restarting with watchdog (windowsapi)
+2025-11-09 23:21:28 |  * Debugger is active!
+2025-11-09 23:21:28 |  * Debugger PIN: 501-271-173
+2025-11-09 23:21:56 | 127.0.0.1 | "qsdfvbvfdx etait..."
+2025-11-09 23:21:57 | 127.0.0.1 - - [09/Nov/2025 23:21:57] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 23:22:00 |  * Detected change in 'C:\\Users\\Aya\\anaconda3\\Lib\\tkinter\\__init__.py', reloading
+2025-11-09 23:22:01 |  * Restarting with watchdog (windowsapi)
+2025-11-09 23:22:02 |  * Debugger is active!
+2025-11-09 23:22:02 |  * Debugger PIN: 501-271-173
+2025-11-09 23:22:15 | 127.0.0.1 - - [09/Nov/2025 23:22:15] "GET / HTTP/1.1" 200 -
+2025-11-09 23:22:21 | 127.0.0.1 - - [09/Nov/2025 23:22:21] "GET / HTTP/1.1" 200 -
+2025-11-09 23:23:56 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:23:57 |  * Restarting with watchdog (windowsapi)
+2025-11-09 23:23:58 |  * Debugger is active!
+2025-11-09 23:23:58 |  * Debugger PIN: 501-271-173
+2025-11-09 23:24:17 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:24:17 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:24:18 |  * Restarting with watchdog (windowsapi)
+2025-11-09 23:24:19 |  * Debugger is active!
+2025-11-09 23:24:19 |  * Debugger PIN: 501-271-173
+2025-11-09 23:24:22 | 127.0.0.1 - - [09/Nov/2025 23:24:22] "GET / HTTP/1.1" 200 -
+2025-11-09 23:24:32 | 127.0.0.1 | "qsxc etait agreable..."
+2025-11-09 23:24:32 | 127.0.0.1 - - [09/Nov/2025 23:24:32] "[35m[1mPOST /analyze HTTP/1.1[0m" 500 -
+2025-11-09 23:24:52 | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-09 23:24:52 | [33mPress CTRL+C to quit[0m
+2025-11-09 23:24:52 |  * Restarting with watchdog (windowsapi)
+2025-11-09 23:24:52 |  * Debugger is active!
+2025-11-09 23:24:52 |  * Debugger PIN: 501-271-173
+2025-11-09 23:24:56 | 127.0.0.1 - - [09/Nov/2025 23:24:56] "GET / HTTP/1.1" 200 -
+2025-11-09 23:25:02 | 127.0.0.1 | "eya etait..."
+2025-11-09 23:25:02 | 127.0.0.1 - - [09/Nov/2025 23:25:02] "POST /analyze HTTP/1.1" 200 -
+2025-11-09 23:27:53 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:27:53 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:27:53 |  * Detected change in 'C:\\Users\\Aya\\Desktop\\projet_analyse_texte\\server.py', reloading
+2025-11-09 23:27:53 |  * Restarting with watchdog (windowsapi)
